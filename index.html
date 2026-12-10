@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CivicConnect | Neighbourhood issue tracker</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head><body>
+<main>
+<header><p class="eyebrow">NEIGHBOURHOOD NOTEBOOK</p><h1>CivicConnect</h1><p>Keep track of local infrastructure issues and the follow-ups you make.</p><p class="notice"><strong>Personal tracker only.</strong> Nothing is sent to a council. Use its official channel to file a report, and don't enter names, exact home addresses, or contact details.</p></header>
+<div class="layout">
+<section aria-labelledby="editor"><h2 id="editor">Log an issue</h2><form id="issue">
+<label>Issue title <input id="title" maxlength="80" required placeholder="e.g. Broken streetlight"></label>
+<label>Category <select id="category"><option>Road</option><option>Water</option><option>Waste</option><option>Streetlight</option><option>Other</option></select></label>
+<label>Public area or landmark <input id="area" maxlength="100" required placeholder="e.g. Near Central Park entrance"></label>
+<label>Notes <textarea id="notes" maxlength="300" rows="3"></textarea></label>
+<div class="actions"><button id="save">Save locally</button><button type="button" id="cancel" hidden>Cancel edit</button></div>
+</form></section>
+<section aria-labelledby="tracker"><h2 id="tracker">Your tracker</h2><p id="summary" class="summary"></p>
+<div class="filters"><label>Search issues <input id="query" type="search" maxlength="100" placeholder="Title or area"></label><label>Filter by status <select id="filter"><option>All</option><option>Logged</option><option>Reported</option><option>Resolved</option></select></label></div>
+<p id="empty">No issues to show.</p><div id="list"></div>
+</section></div>
+<section class="data" aria-labelledby="backup"><h2 id="backup">Your data</h2><p>Saved in this browser. Download a copy before clearing browser data.</p>
+<div class="actions"><button id="export">Download JSON backup</button><button id="import">Restore JSON backup</button><input type="file" id="file" accept=".json,application/json" hidden></div>
+<p id="message" role="status"></p></section>
+</main>
+<template id="card"><article><h3></h3><p class="meta"></p><p class="detail"></p><label class="state">Status <select><option>Logged</option><option>Reported</option><option>Resolved</option></select></label><div class="actions"><button class="edit">Edit</button><button class="remove">Delete</button></div><div class="confirm" hidden><p>Delete this issue from this browser?</p><div class="actions"><button class="yes">Delete issue</button><button class="no">Keep issue</button></div></div></article></template>
+</body></html>
