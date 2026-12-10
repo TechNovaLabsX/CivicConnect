@@ -1,6 +1,6 @@
 # CivicConnect
 
-[Open CivicConnect on Vercel](https://civicconnect-sigma-two.vercel.app/) | [Download the Word project report](./docs/project-report.docx?raw=true)
+[Open CivicConnect on Vercel](https://civicconnect-sigma-two.vercel.app/) | [Download the Word project report](./docs/CivicConnect.docx?raw=true)
 
 CivicConnect is a private-in-your-browser notebook for tracking infrastructure issues. It is not a municipal service: entries and status changes are never sent to officials. Report issues using your local authority’s official channel; do not enter names, contact details, or exact home addresses.
 
